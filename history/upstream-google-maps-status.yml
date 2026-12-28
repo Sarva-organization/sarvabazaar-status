@@ -1,7 +1,7 @@
 url: https://www.sarvabazaar.com/api/health/vendor-status?vendor=maps&strict=1
 status: up
 code: 200
-responseTime: 181
-lastUpdated: 2026-12-27T02:18:54.070Z
+responseTime: 200
+lastUpdated: 2026-12-28T02:42:35.671Z
 startTime: 2026-08-18T07:26:46.352Z
 generator: Upptime <https://github.com/upptime/upptime>
