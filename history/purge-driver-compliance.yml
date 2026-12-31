@@ -1,7 +1,7 @@
 url: https://www.sarvabazaar.com/api/health/functions?job=purgeDriverComplianceData
 status: up
 code: 200
-responseTime: 191
-lastUpdated: 2026-12-30T03:17:06.950Z
+responseTime: 105
+lastUpdated: 2026-12-31T03:28:35.446Z
 startTime: 2026-08-12T22:09:11.698Z
 generator: Upptime <https://github.com/upptime/upptime>
