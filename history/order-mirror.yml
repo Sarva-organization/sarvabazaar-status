@@ -1,7 +1,7 @@
 url: https://www.sarvabazaar.com/api/health/triggers?check=order-mirror
 status: up
 code: 200
-responseTime: 249
-lastUpdated: 2026-12-30T03:17:07.848Z
+responseTime: 149
+lastUpdated: 2026-12-31T03:28:36.258Z
 startTime: 2026-08-09T21:25:51.401Z
 generator: Upptime <https://github.com/upptime/upptime>
